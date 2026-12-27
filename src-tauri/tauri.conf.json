@@ -7,7 +7,7 @@
   "app": {
     "windows": [{ "title": "Drako", "width": 1200, "height": 760, "minWidth": 800, "minHeight": 560, "dragDropEnabled": false }],
     "security": {
-      "csp": "default-src 'self'; script-src 'self' 'sha256-cthFbwgJXQhrqz4bUqTL46EJQ8Fvz2op/fEdHuAhks8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://uazyswzoacmdcilwcptv.supabase.co wss://uazyswzoacmdcilwcptv.supabase.co https://accounts.spotify.com https://api.spotify.com https://itunes.apple.com stun:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'"
+      "csp": "default-src 'self'; script-src 'self' 'sha256-mzhsztrYY6afYEYFoiYQ/AubzsoQvtcwhl7s3ELKfhg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://uazyswzoacmdcilwcptv.supabase.co wss://uazyswzoacmdcilwcptv.supabase.co https://accounts.spotify.com https://api.spotify.com https://itunes.apple.com stun:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'"
     }
   },
   "bundle": {
